@@ -16,7 +16,7 @@ PAIRS = [
     "AUDCAD", "EURCAD", "GBPCAD", "XAUUSD", "BTCUSD"
 ]
 
-TS_STATUS = "ON"     
+TS_STATUS = "OFF"     
 TS_TIMEFRAME = "1d"  
 
 S8020_STATUS = "ON"     
@@ -88,7 +88,6 @@ def hitung_rsi_momentum(df):
     return rsi.iloc[-1]
 
 def get_d1_from_h4(bq, symbol):
-    """Mengambil data H4, merakitnya menjadi D1 (GMT+2)"""
     try:
         bars = bq.ohlc(symbol, interval="4h", limit=500)
         if not bars: return None, None
@@ -110,7 +109,6 @@ def get_d1_from_h4(bq, symbol):
     except: return None, None
 
 def get_h1_for_pinball(bq, symbol):
-    """Mengambil data H1 terbaru untuk mencari Kotak Jam Pertama"""
     try:
         bars = bq.ohlc(symbol, interval="1h", limit=10)
         if not bars: return None
@@ -118,7 +116,7 @@ def get_h1_for_pinball(bq, symbol):
         df.rename(columns={'open':'Open', 'high':'High', 'low':'Low', 'close':'Close'}, inplace=True)
         df['openTime'] = pd.to_datetime(df['openTime'])
         df.set_index('openTime', inplace=True)
-        df.index = df.index.tz_localize(None) + pd.Timedelta(hours=2) # GMT+2
+        df.index = df.index.tz_localize(None) + pd.Timedelta(hours=2) 
         return df
     except: return None
 
@@ -136,6 +134,7 @@ def cek_ts(symbol, df, state):
     tgl = str(df.index[-1])
     if state.get(f"{symbol}_TS") == tgl: return None
     
+    df = df.copy() # Fix SettingWithCopyWarning
     df['ATR'] = hitung_atr(df, ATR_PERIOD)
     curr = df.iloc[-1]
     lookback = df.iloc[-21:-1]
@@ -172,6 +171,7 @@ def cek_8020(symbol, df, state):
     tgl = str(df.index[-1])
     if state.get(f"{symbol}_8020") == tgl: return None
     
+    df = df.copy() # Fix SettingWithCopyWarning
     df['ATR'] = hitung_atr(df, ATR_PERIOD)
     prev = df.iloc[-1]
     atr_val = float(prev['ATR'])
@@ -199,6 +199,8 @@ def cek_8020(symbol, df, state):
 def jalankan():
     now_utc = datetime.now(timezone.utc)
     now_wib = now_utc + timedelta(hours=7)
+    now_gmt2 = now_utc + timedelta(hours=2)
+    
     waktu_proses = now_wib.strftime("%d %b %y, %H:%M WIB")
     today_str = now_wib.strftime("%Y-%m-%d")
     
@@ -213,7 +215,7 @@ def jalankan():
     bq = Biquote()
     sinyal_kirim = []
 
-    # --- FASE 1: MOMENTUM PINBALL (Hanya Jalan Jam 05:xx & 06:xx) ---
+    # --- FASE 1: MOMENTUM PINBALL ---
     if PINBALL_STATUS == "ON":
         # Jam 05:05 - Cek Watchlist (Hitung RSI)
         if now_wib.hour == 5 and state.get("pinball_watch_date") != today_str:
@@ -222,9 +224,13 @@ def jalankan():
             for sym in PAIRS:
                 df_d1, _ = get_d1_from_h4(bq, sym)
                 if df_d1 is not None and len(df_d1) > ATR_PERIOD:
-                    df_closed = df_d1.iloc[:-1]
+                    # FIX TIME SHIFT: Buang candle hari ini jika masih live
+                    if df_d1.index[-1].date() == now_gmt2.date():
+                        df_closed = df_d1.iloc[:-1].copy()
+                    else:
+                        df_closed = df_d1.copy()
+                        
                     df_closed['ATR'] = hitung_atr(df_closed, ATR_PERIOD)
-                    
                     rsi_val = hitung_rsi_momentum(df_closed)
                     atr_val = float(df_closed['ATR'].iloc[-1])
                     rng = float(df_closed['High'].iloc[-1] - df_closed['Low'].iloc[-1])
@@ -233,7 +239,7 @@ def jalankan():
                     if not pd.isna(rsi_val) and (rsi_val < 30 or rsi_val > 70):
                         status_rsi = "Oversold" if rsi_val < 30 else "Overbought"
                         watchlist.append(f"• {sym} (RSI: {rsi_val:.1f} {status_rsi}, Candle: {atr_mult:.2f} ATR)")
-                time.sleep(2) # Jeda 2 detik
+                time.sleep(2)
             
             if watchlist:
                 msg = (f"🔍 <b>PINBALL WATCHLIST</b> - {waktu_proses}\n"
@@ -251,7 +257,6 @@ def jalankan():
             for sym in watchlist_pairs:
                 df_h1 = get_h1_for_pinball(bq, sym)
                 if df_h1 is not None and not df_h1.empty:
-                    # Cari candle H1 yang jamnya 05:00 WIB
                     h1_first_hour = df_h1[df_h1.index.hour == 5]
                     if not h1_first_hour.empty:
                         candle = h1_first_hour.iloc[0]
@@ -259,7 +264,13 @@ def jalankan():
                         low_h1 = float(candle['Low'])
                         
                         df_d1, _ = get_d1_from_h4(bq, sym)
-                        rsi_val = hitung_rsi_momentum(df_d1.iloc[:-1]) if df_d1 is not None else 50
+                        # Pastikan untuk hitung RSI arah pakai data closed
+                        if df_d1.index[-1].date() == now_gmt2.date():
+                            df_closed = df_d1.iloc[:-1]
+                        else:
+                            df_closed = df_d1
+                            
+                        rsi_val = hitung_rsi_momentum(df_closed) if df_d1 is not None else 50
                         dir_setup = "BUY" if rsi_val < 30 else "SELL" if rsi_val > 70 else None
                         
                         if dir_setup:
@@ -271,7 +282,7 @@ def jalankan():
                                    f"Entry: <code>{s_pinball['entry']:.5f}</code> ({dir_setup} Stop)\n"
                                    f"SL: <code>{s_pinball['sl']:.5f}</code>")
                             sinyal_kirim.append(msg)
-                time.sleep(2) # Jeda 2 detik
+                time.sleep(2)
             
             state["pinball_entry_date"] = today_str
             state["pinball_watch_pairs"] = []
@@ -283,7 +294,12 @@ def jalankan():
         
         df_d1, _ = get_d1_from_h4(bq, sym)
         if df_d1 is None: continue
-        df_closed = df_d1.iloc[:-1]
+        
+        # FIX TIME SHIFT
+        if df_d1.index[-1].date() == now_gmt2.date():
+            df_closed = df_d1.iloc[:-1].copy()
+        else:
+            df_closed = df_d1.copy()
 
         if TS_STATUS == "ON":
             s_ts = cek_ts(sym, df_closed, state)
@@ -313,7 +329,7 @@ def jalankan():
                        f"Candle Kemarin: {s_8020['range']*10000:.0f} pips ({s_8020['atr_mult']:.2f} ATR) 🔥")
                 sinyal_kirim.append(msg)
         
-        time.sleep(2) # Jeda 2 detik di akhir loop pair
+        time.sleep(2) 
 
     # --- FASE 3: PANTAU TRIGGER, EXPIRY & TRAILING ---
     for sym in list(active.keys()):
@@ -323,8 +339,17 @@ def jalankan():
         for key in list(active[sym].keys()):
             s = active[sym][key]
             
-            df_check, current_candle_time = get_d1_from_h4(bq, sym)
-            if df_check is not None and s.get('setup_time'):
+            df_check, _ = get_d1_from_h4(bq, sym)
+            if df_check is not None:
+                if df_check.index[-1].date() == now_gmt2.date():
+                    df_check_closed = df_check.iloc[:-1]
+                else:
+                    df_check_closed = df_check
+            else:
+                df_check_closed = None
+                
+            if df_check_closed is not None and s.get('setup_time'):
+                current_candle_time = str(df_check_closed.index[-1])
                 if current_candle_time != s['setup_time'] and s['status'] in ['WAITING', 'WARNING', 'EXECUTION']:
                     msg = f"⏰ <b>{sym}</b> - {s['type']} DIBATALKAN (Kadaluwarsa)\nHarga tidak menyentuh Entry sesuai batas waktu."
                     sinyal_kirim.append(msg)
@@ -356,8 +381,8 @@ def jalankan():
                         sinyal_kirim.append(msg)
                         
                 elif s['status'] == 'TRIGGERED':
-                    if df_check is not None and len(df_check) >= 3:
-                        low3 = float(df_check['Low'].tail(3).min()) if s['dir'] == "BUY" else float(df_check['High'].tail(3).max())
+                    if df_check_closed is not None and len(df_check_closed) >= 3:
+                        low3 = float(df_check_closed['Low'].tail(3).min()) if s['dir'] == "BUY" else float(df_check_closed['High'].tail(3).max())
                         if s['dir'] == "BUY" and low3 > s.get('sl_aktif', 0):
                             s['sl_aktif'] = low3
                             msg = f"🔄 <b>{sym}</b> - UPDATE SL - {waktu_proses}\nPindahkan SL ke: <code>{low3:.5f}</code>"
@@ -391,7 +416,7 @@ def jalankan():
                         msg = f"🔔 <b>{sym}</b> - TERSENGGOL - {waktu_proses}\nHarga: <code>{bid:.5f}</code>"
                         sinyal_kirim.append(msg)
         
-        time.sleep(1) # Jeda 1 detik untuk trigger check
+        time.sleep(1)
 
     # --- FASE 4: SIMPAN & KIRIM ---
     save_json("state.json", state)
