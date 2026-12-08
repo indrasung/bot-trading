@@ -1,2 +1,54 @@
 {
+    "USDCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.856305,
+            "atr_val": 0.00556607142857143,
+            "range": 0.0045600000000000085,
+            "atr_mult": 0.8192492781520706,
+            "tf": "1d",
+            "setup_time": "2026-12-08 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "NZDCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.46307,
+            "atr_val": 0.0028117857142857133,
+            "range": 0.0031999999999999806,
+            "atr_mult": 1.1380668106185634,
+            "tf": "1d",
+            "setup_time": "2026-12-08 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "EURCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.930065,
+            "atr_val": 0.004515714285714297,
+            "range": 0.0038000000000000256,
+            "atr_mult": 0.8415058525783015,
+            "tf": "1d",
+            "setup_time": "2026-12-08 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "GBPCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.11374,
+            "atr_val": 0.00577785714285712,
+            "range": 0.006909999999999972,
+            "atr_mult": 1.1959451106440844,
+            "tf": "1d",
+            "setup_time": "2026-12-08 00:00:00",
+            "status": "WAITING"
+        }
+    }
 }
