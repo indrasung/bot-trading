@@ -30,5 +30,15 @@
     "EURCHF_8020": "2026-12-07 00:00:00",
     "AUDCAD_8020": "2026-12-07 00:00:00",
     "EURCAD_8020": "2026-12-07 00:00:00",
-    "GBPCAD_8020": "2026-12-07 00:00:00"
+    "GBPCAD_8020": "2026-12-07 00:00:00",
+    "pinball_watch_date": "2026-12-09",
+    "pinball_watch_pairs": [
+        "EURUSD",
+        "NZDUSD",
+        "EURGBP",
+        "GBPCHF",
+        "EURCAD",
+        "GBPCAD",
+        "XAUUSD"
+    ]
 }
