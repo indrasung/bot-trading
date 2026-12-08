@@ -22,7 +22,7 @@
             "atr_mult": 1.1380668106185634,
             "tf": "1d",
             "setup_time": "2026-12-08 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "EURCHF": {
