@@ -32,13 +32,6 @@
     "EURCAD_8020": "2026-12-07 00:00:00",
     "GBPCAD_8020": "2026-12-07 00:00:00",
     "pinball_watch_date": "2026-12-09",
-    "pinball_watch_pairs": [
-        "EURUSD",
-        "NZDUSD",
-        "EURGBP",
-        "GBPCHF",
-        "EURCAD",
-        "GBPCAD",
-        "XAUUSD"
-    ]
+    "pinball_watch_pairs": [],
+    "pinball_entry_date": "2026-12-09"
 }
