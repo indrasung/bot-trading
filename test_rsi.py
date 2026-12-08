@@ -46,7 +46,8 @@ def get_data_d1_synced(bq, symbol):
             'Open': 'first', 'High': 'max', 'Low': 'min', 'Close': 'last'
         }).dropna()
         return df_d1, str(df_d1.index[-1])
-    except Exception as e:
+        except Exception as e:
+        print(f"ERROR {symbol}: {e}")  # <--- TAMBAHKAN BARIS INI
         return None, None
 
 def main():
