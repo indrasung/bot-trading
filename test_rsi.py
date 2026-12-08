@@ -29,8 +29,9 @@ def hitung_rsi_momentum(df):
 
 def get_data_d1_synced(bq, symbol):
     try:
-        bars = bq.ohlc(symbol, interval="1h", limit=2000) # Ambil data yang cukup
+        bars = bq.ohlc(symbol, interval="1h", limit=2000)
         if not bars: return None, None
+        
         df = pd.DataFrame(bars)
         if 'isOpen' in df.columns: df = df[~df['isOpen']]
         
@@ -38,16 +39,16 @@ def get_data_d1_synced(bq, symbol):
         df['openTime'] = pd.to_datetime(df['openTime'])
         df.set_index('openTime', inplace=True)
         
-        # Geser ke GMT+2 (Server MT4)
         df.index = df.index.tz_localize(None) + pd.Timedelta(hours=2)
         
-        # Rakit D1
         df_d1 = df.resample('1D').agg({
             'Open': 'first', 'High': 'max', 'Low': 'min', 'Close': 'last'
         }).dropna()
+        
         return df_d1, str(df_d1.index[-1])
-        except Exception as e:
-        print(f"ERROR {symbol}: {e}")  # <--- TAMBAHKAN BARIS INI
+        
+    except Exception as e:
+        print(f"ERROR {symbol}: {e}") # <--- Ini baris yang menampilkan error aslinya
         return None, None
 
 def main():
