@@ -16,18 +16,15 @@ PAIRS = [
     "AUDCAD", "EURCAD", "GBPCAD", "XAUUSD", "BTCUSD"
 ]
 
-# 1. TURTLE SOUP (TS & TS+) - Default D1
-TS_STATUS = "OFF"     
+TS_STATUS = "ON"     
 TS_TIMEFRAME = "1d"  
 
-# 2. 80-20 STRATEGY - Default D1
 S8020_STATUS = "ON"     
 S8020_TIMEFRAME = "1d"  
 
-# 3. MOMENTUM PINBALL (Rakit H1 ke D1, Cek RSI & Ukuran Candle)
 PINBALL_STATUS = "ON"     
 
-# 4. Parameter Global
+# Parameter Global
 SPREAD_MAX_R = 0.15
 ENTRY_ATR = 0.15
 STOP_ATR = 0.04
@@ -90,12 +87,11 @@ def hitung_rsi_momentum(df):
     rsi = 100 - (100 / (1 + rs))
     return rsi.iloc[-1]
 
-def get_data_d1_synced(bq, symbol):
-    """Mengambil data H1, merakitnya menjadi D1 (GMT+2), dan membuang candle live."""
+def get_d1_from_h4(bq, symbol):
+    """Mengambil data H4, merakitnya menjadi D1 (GMT+2)"""
     try:
-        bars = bq.ohlc(symbol, interval="1h", limit=5000)
+        bars = bq.ohlc(symbol, interval="4h", limit=500)
         if not bars: return None, None
-        
         df = pd.DataFrame(bars)
         if 'isOpen' in df.columns: df = df[~df['isOpen']]
         
@@ -110,11 +106,21 @@ def get_data_d1_synced(bq, symbol):
         df_d1 = df.resample('1D').agg({
             'Open': 'first', 'High': 'max', 'Low': 'min', 'Close': 'last'
         }).dropna()
-        
         return df_d1, str(df_d1.index[-1])
-    except Exception as e:
-        print(f"Error data {symbol}: {e}")
-        return None, None
+    except: return None, None
+
+def get_h1_for_pinball(bq, symbol):
+    """Mengambil data H1 terbaru untuk mencari Kotak Jam Pertama"""
+    try:
+        bars = bq.ohlc(symbol, interval="1h", limit=10)
+        if not bars: return None
+        df = pd.DataFrame(bars)
+        df.rename(columns={'open':'Open', 'high':'High', 'low':'Low', 'close':'Close'}, inplace=True)
+        df['openTime'] = pd.to_datetime(df['openTime'])
+        df.set_index('openTime', inplace=True)
+        df.index = df.index.tz_localize(None) + pd.Timedelta(hours=2) # GMT+2
+        return df
+    except: return None
 
 def get_live_tick(bq, symbol):
     try:
@@ -207,13 +213,14 @@ def jalankan():
     bq = Biquote()
     sinyal_kirim = []
 
-    # --- FASE 1: MOMENTUM PINBALL ---
+    # --- FASE 1: MOMENTUM PINBALL (Hanya Jalan Jam 05:xx & 06:xx) ---
     if PINBALL_STATUS == "ON":
-        # Jam 05:05 - Cek Watchlist
+        # Jam 05:05 - Cek Watchlist (Hitung RSI)
         if now_wib.hour == 5 and state.get("pinball_watch_date") != today_str:
             watchlist = []
+            print("[INFO] Mencari Pinball Watchlist...")
             for sym in PAIRS:
-                df_d1, _ = get_data_d1_synced(bq, sym)
+                df_d1, _ = get_d1_from_h4(bq, sym)
                 if df_d1 is not None and len(df_d1) > ATR_PERIOD:
                     df_closed = df_d1.iloc[:-1]
                     df_closed['ATR'] = hitung_atr(df_closed, ATR_PERIOD)
@@ -226,6 +233,7 @@ def jalankan():
                     if not pd.isna(rsi_val) and (rsi_val < 30 or rsi_val > 70):
                         status_rsi = "Oversold" if rsi_val < 30 else "Overbought"
                         watchlist.append(f"• {sym} (RSI: {rsi_val:.1f} {status_rsi}, Candle: {atr_mult:.2f} ATR)")
+                time.sleep(2) # Jeda 2 detik
             
             if watchlist:
                 msg = (f"🔍 <b>PINBALL WATCHLIST</b> - {waktu_proses}\n"
@@ -236,30 +244,21 @@ def jalankan():
             state["pinball_watch_date"] = today_str
             state["pinball_watch_pairs"] = [w.split(' ')[1] for w in watchlist]
             
-        # Jam 06:05 - Cek Entry
+        # Jam 06:05 - Cek Entry (Ambil Kotak Jam Pertama H1)
         if now_wib.hour == 6 and state.get("pinball_entry_date") != today_str:
             watchlist_pairs = state.get("pinball_watch_pairs", [])
+            print(f"[INFO] Mencari Pinball Entry untuk {len(watchlist_pairs)} pair...")
             for sym in watchlist_pairs:
-                df_d1, _ = get_data_d1_synced(bq, sym)
-                df_h1, _ = get_data_d1_synced(bq, sym) # Ambil H1 live (kita pakai helper resample D1 yang terakhir)
-                
-                # Kita cari candle H1 pertama setelah candle D1 terakhir tutup.
-                # Karena get_data_d1_synced membuang candle live, kita butuh data mentah H1.
-                try:
-                    bars = bq.ohlc(sym, interval="1h", limit=100)
-                    df_h1 = pd.DataFrame(bars)
-                    df_h1['openTime'] = pd.to_datetime(df_h1['openTime'])
-                    df_h1.set_index('openTime', inplace=True)
-                    df_h1.rename(columns={'open':'Open', 'high':'High', 'low':'Low', 'close':'Close'}, inplace=True)
-                    
-                    # Filter: Ambil H1 yang jam-nya >= 05:00 WIB (atau 22:00 UTC kemarin)
-                    # Kita ambil 2 candle H1 terakhir sebelum jam 06:05 WIB
-                    last_h1 = df_h1.iloc[-2] # Candle H1 yang baru saja tutup (05:00-06:00)
-                    
-                    if last_h1.name.hour == 21 or last_h1.name.hour == 22: # Asumsi UTC
-                        high_h1 = float(last_h1['High'])
-                        low_h1 = float(last_h1['Low'])
+                df_h1 = get_h1_for_pinball(bq, sym)
+                if df_h1 is not None and not df_h1.empty:
+                    # Cari candle H1 yang jamnya 05:00 WIB
+                    h1_first_hour = df_h1[df_h1.index.hour == 5]
+                    if not h1_first_hour.empty:
+                        candle = h1_first_hour.iloc[0]
+                        high_h1 = float(candle['High'])
+                        low_h1 = float(candle['Low'])
                         
+                        df_d1, _ = get_d1_from_h4(bq, sym)
                         rsi_val = hitung_rsi_momentum(df_d1.iloc[:-1]) if df_d1 is not None else 50
                         dir_setup = "BUY" if rsi_val < 30 else "SELL" if rsi_val > 70 else None
                         
@@ -272,8 +271,7 @@ def jalankan():
                                    f"Entry: <code>{s_pinball['entry']:.5f}</code> ({dir_setup} Stop)\n"
                                    f"SL: <code>{s_pinball['sl']:.5f}</code>")
                             sinyal_kirim.append(msg)
-                except Exception as e:
-                    print(f"Error Pinball Entry {sym}: {e}")
+                time.sleep(2) # Jeda 2 detik
             
             state["pinball_entry_date"] = today_str
             state["pinball_watch_pairs"] = []
@@ -283,7 +281,7 @@ def jalankan():
         bid, ask, spread = get_live_tick(bq, sym)
         if not bid: continue
         
-        df_d1, _ = get_data_d1_synced(bq, sym)
+        df_d1, _ = get_d1_from_h4(bq, sym)
         if df_d1 is None: continue
         df_closed = df_d1.iloc[:-1]
 
@@ -314,6 +312,8 @@ def jalankan():
                        f"Exec: <code>{target_exec:.5f}</code> (Jarak: {jarak_exec:.5f})\n"
                        f"Candle Kemarin: {s_8020['range']*10000:.0f} pips ({s_8020['atr_mult']:.2f} ATR) 🔥")
                 sinyal_kirim.append(msg)
+        
+        time.sleep(2) # Jeda 2 detik di akhir loop pair
 
     # --- FASE 3: PANTAU TRIGGER, EXPIRY & TRAILING ---
     for sym in list(active.keys()):
@@ -323,7 +323,7 @@ def jalankan():
         for key in list(active[sym].keys()):
             s = active[sym][key]
             
-            df_check, current_candle_time = get_data_d1_synced(bq, sym)
+            df_check, current_candle_time = get_d1_from_h4(bq, sym)
             if df_check is not None and s.get('setup_time'):
                 if current_candle_time != s['setup_time'] and s['status'] in ['WAITING', 'WARNING', 'EXECUTION']:
                     msg = f"⏰ <b>{sym}</b> - {s['type']} DIBATALKAN (Kadaluwarsa)\nHarga tidak menyentuh Entry sesuai batas waktu."
@@ -390,6 +390,8 @@ def jalankan():
                         s['status'] = 'TRIGGERED'
                         msg = f"🔔 <b>{sym}</b> - TERSENGGOL - {waktu_proses}\nHarga: <code>{bid:.5f}</code>"
                         sinyal_kirim.append(msg)
+        
+        time.sleep(1) # Jeda 1 detik untuk trigger check
 
     # --- FASE 4: SIMPAN & KIRIM ---
     save_json("state.json", state)
