@@ -48,7 +48,7 @@
             "atr_mult": 1.1959451106440844,
             "tf": "1d",
             "setup_time": "2026-12-08 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     }
 }
