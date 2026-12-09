@@ -9,7 +9,7 @@
             "atr_mult": 0.8192492781520706,
             "tf": "1d",
             "setup_time": "2026-12-08 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "NZDCHF": {
