@@ -27,19 +27,7 @@
             "exit_warned": true
         }
     },
-    "EURCHF": {
-        "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 0.930065,
-            "atr_val": 0.004515714285714297,
-            "range": 0.0038000000000000256,
-            "atr_mult": 0.8415058525783015,
-            "tf": "1d",
-            "setup_time": "2026-12-08 00:00:00",
-            "status": "WARNING"
-        }
-    },
+    "EURCHF": {},
     "GBPCHF": {
         "8020": {
             "type": "80-20 SELL",
@@ -52,6 +40,45 @@
             "setup_time": "2026-12-08 00:00:00",
             "status": "TRIGGERED",
             "exit_warned": true
+        }
+    },
+    "AUDCAD": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.94437,
+            "atr_val": 0.0059242857142857075,
+            "range": 0.007530000000000037,
+            "atr_mult": 1.271039305522072,
+            "tf": "1d",
+            "setup_time": "2026-12-09 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "EURCAD": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.55749,
+            "atr_val": 0.006936428571428558,
+            "range": 0.011039999999999939,
+            "atr_mult": 1.5915971578622123,
+            "tf": "1d",
+            "setup_time": "2026-12-09 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "GBPCAD": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.866725,
+            "atr_val": 0.007588571428571421,
+            "range": 0.014110000000000067,
+            "atr_mult": 1.8593750000000107,
+            "tf": "1d",
+            "setup_time": "2026-12-09 00:00:00",
+            "status": "WAITING"
         }
     }
 }
