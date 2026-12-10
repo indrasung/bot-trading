@@ -3,14 +3,13 @@
         "8020": {
             "type": "80-20 SELL",
             "dir": "SELL",
-            "level_entry": 0.856305,
-            "atr_val": 0.00556607142857143,
-            "range": 0.0045600000000000085,
-            "atr_mult": 0.8192492781520706,
+            "level_entry": 0.865875,
+            "atr_val": 0.005961785714285707,
+            "range": 0.01472999999999991,
+            "atr_mult": 2.4707362367459296,
             "tf": "1d",
-            "setup_time": "2026-12-08 00:00:00",
-            "status": "TRIGGERED",
-            "exit_warned": true
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
         }
     },
     "NZDCHF": {
@@ -44,40 +43,158 @@
     },
     "AUDCAD": {
         "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 0.94437,
-            "atr_val": 0.0059242857142857075,
-            "range": 0.007530000000000037,
-            "atr_mult": 1.271039305522072,
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 0.93711,
+            "atr_val": 0.005911785714285712,
+            "range": 0.006240000000000023,
+            "atr_mult": 1.0555186371050609,
             "tf": "1d",
-            "setup_time": "2026-12-09 00:00:00",
-            "status": "WAITING"
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WARNING"
         }
     },
     "EURCAD": {
         "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 1.55749,
-            "atr_val": 0.006936428571428558,
-            "range": 0.011039999999999939,
-            "atr_mult": 1.5915971578622123,
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 1.5502,
+            "atr_val": 0.006888571428571418,
+            "range": 0.006450000000000067,
+            "atr_mult": 0.9363334715885635,
             "tf": "1d",
-            "setup_time": "2026-12-09 00:00:00",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WARNING"
+        }
+    },
+    "GBPCAD": {},
+    "EURUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 1.076075,
+            "atr_val": 0.005530000000000003,
+            "range": 0.013060000000000072,
+            "atr_mult": 2.361663652802905,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
             "status": "WAITING"
         }
     },
-    "GBPCAD": {
+    "GBPUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 1.290815,
+            "atr_val": 0.006146071428571439,
+            "range": 0.01429999999999998,
+            "atr_mult": 2.326689522924044,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "AUDUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 0.65038,
+            "atr_val": 0.004970357142857151,
+            "range": 0.00990000000000002,
+            "atr_mult": 1.9918085794352236,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "USDCAD": {
         "8020": {
             "type": "80-20 SELL",
             "dir": "SELL",
-            "level_entry": 1.866725,
-            "atr_val": 0.007588571428571421,
-            "range": 0.014110000000000067,
-            "atr_mult": 1.8593750000000107,
+            "level_entry": 1.441485,
+            "atr_val": 0.00649214285714282,
+            "range": 0.013254999999999795,
+            "atr_mult": 2.0416987567388953,
             "tf": "1d",
-            "setup_time": "2026-12-09 00:00:00",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "NZDUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 0.53528,
+            "atr_val": 0.0037785714285714406,
+            "range": 0.008500000000000063,
+            "atr_mult": 2.249527410207949,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "GBPJPY": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 208.659,
+            "atr_val": 1.0641785714285723,
+            "range": 1.5660000000000025,
+            "atr_mult": 1.4715575393496,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "EURJPY": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 173.9495,
+            "atr_val": 0.780142857142861,
+            "range": 1.4850000000000136,
+            "atr_mult": 1.9034975279252964,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "NZDJPY": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 86.536,
+            "atr_val": 0.6035357142857133,
+            "range": 1.0529999999999973,
+            "atr_mult": 1.7447186224036908,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WAITING"
+        }
+    },
+    "XAUUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 3695.532,
+            "atr_val": 102.03314285714282,
+            "range": 136.27599999999984,
+            "atr_mult": 1.3356052375138598,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
+            "status": "WARNING"
+        }
+    },
+    "BTCUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 47142.33,
+            "atr_val": 4073.5399999999995,
+            "range": 3290.2999999999956,
+            "atr_mult": 0.8077249763105299,
+            "tf": "1d",
+            "setup_time": "2026-12-10 00:00:00",
             "status": "WAITING"
         }
     }
