@@ -51,7 +51,7 @@
             "atr_mult": 1.0555186371050609,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "EURCAD": {
@@ -182,7 +182,7 @@
             "atr_mult": 1.3356052375138598,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "BTCUSD": {
