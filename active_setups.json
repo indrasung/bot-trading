@@ -130,7 +130,7 @@
             "atr_mult": 2.249527410207949,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "GBPJPY": {
