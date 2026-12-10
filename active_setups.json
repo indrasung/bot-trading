@@ -104,7 +104,7 @@
             "atr_mult": 1.9918085794352236,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "USDCAD": {
@@ -130,7 +130,7 @@
             "atr_mult": 2.249527410207949,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "GBPJPY": {
@@ -170,7 +170,7 @@
             "atr_mult": 1.7447186224036908,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "XAUUSD": {
