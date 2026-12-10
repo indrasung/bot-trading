@@ -169,7 +169,7 @@
             "atr_mult": 1.7447186224036908,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "XAUUSD": {
