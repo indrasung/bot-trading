@@ -198,7 +198,7 @@
             "atr_mult": 0.8077249763105299,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     }
 }
