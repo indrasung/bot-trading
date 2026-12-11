@@ -105,7 +105,7 @@
             "atr_mult": 1.9918085794352236,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     },
     "USDCAD": {
