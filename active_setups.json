@@ -188,7 +188,8 @@
             "atr_mult": 1.3356052375138598,
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 3664.251
         }
     },
     "BTCUSD": {
