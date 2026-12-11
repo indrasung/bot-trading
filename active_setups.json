@@ -52,7 +52,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.934235
+            "sl_aktif": 0.934235,
+            "exit_warned": true
         }
     },
     "EURCAD": {
@@ -66,7 +67,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.54593
+            "sl_aktif": 1.54593,
+            "exit_warned": true
         }
     },
     "GBPCAD": {},
@@ -94,7 +96,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.290155
+            "sl_aktif": 1.290155,
+            "exit_warned": true
         }
     },
     "AUDUSD": {
@@ -108,7 +111,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.649175
+            "sl_aktif": 0.649175,
+            "exit_warned": true
         }
     },
     "USDCAD": {
@@ -135,7 +139,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.53456
+            "sl_aktif": 0.53456,
+            "exit_warned": true
         }
     },
     "GBPJPY": {
@@ -149,7 +154,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 208.109
+            "sl_aktif": 208.109,
+            "exit_warned": true
         }
     },
     "EURJPY": {
@@ -163,7 +169,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 173.9495
+            "sl_aktif": 173.9495,
+            "exit_warned": true
         }
     },
     "NZDJPY": {
@@ -177,7 +184,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.3915
+            "sl_aktif": 86.3915,
+            "exit_warned": true
         }
     },
     "XAUUSD": {
@@ -191,7 +199,8 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 3664.251
+            "sl_aktif": 3664.251,
+            "exit_warned": true
         }
     },
     "BTCUSD": {
