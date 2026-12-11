@@ -1,17 +1,5 @@
 {
-    "USDCHF": {
-        "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 0.865875,
-            "atr_val": 0.005961785714285707,
-            "range": 0.01472999999999991,
-            "atr_mult": 2.4707362367459296,
-            "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "WAITING"
-        }
-    },
+    "USDCHF": {},
     "NZDCHF": {
         "8020": {
             "type": "80-20 SELL",
@@ -67,24 +55,12 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.54593,
+            "sl_aktif": 1.54645,
             "exit_warned": true
         }
     },
     "GBPCAD": {},
-    "EURUSD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 1.076075,
-            "atr_val": 0.005530000000000003,
-            "range": 0.013060000000000072,
-            "atr_mult": 2.361663652802905,
-            "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "WAITING"
-        }
-    },
+    "EURUSD": {},
     "GBPUSD": {
         "8020": {
             "type": "80-20 BUY",
@@ -115,19 +91,7 @@
             "exit_warned": true
         }
     },
-    "USDCAD": {
-        "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 1.441485,
-            "atr_val": 0.00649214285714282,
-            "range": 0.013254999999999795,
-            "atr_mult": 2.0416987567388953,
-            "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "WAITING"
-        }
-    },
+    "USDCAD": {},
     "NZDUSD": {
         "8020": {
             "type": "80-20 BUY",
@@ -154,7 +118,7 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 208.109,
+            "sl_aktif": 208.192,
             "exit_warned": true
         }
     },
@@ -203,17 +167,5 @@
             "exit_warned": true
         }
     },
-    "BTCUSD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 47142.33,
-            "atr_val": 4073.5399999999995,
-            "range": 3290.2999999999956,
-            "atr_mult": 0.8077249763105299,
-            "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "EXECUTION"
-        }
-    }
+    "BTCUSD": {}
 }
