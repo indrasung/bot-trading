@@ -33,15 +33,13 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.93711,
-            "atr_val": 0.005911785714285712,
-            "range": 0.006240000000000023,
-            "atr_mult": 1.0555186371050609,
+            "level_entry": 0.93052,
+            "atr_val": 0.005213214285714284,
+            "range": 0.008669999999999956,
+            "atr_mult": 1.6630814550935045,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.934235,
-            "exit_warned": true
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
         }
     },
     "EURCAD": {
@@ -60,35 +58,43 @@
         }
     },
     "GBPCAD": {},
-    "EURUSD": {},
+    "EURUSD": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 1.073705,
+            "atr_val": 0.0056578571428571745,
+            "range": 0.005350000000000188,
+            "atr_mult": 0.9455876783234719,
+            "tf": "1d",
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
+        }
+    },
     "GBPUSD": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 1.290815,
-            "atr_val": 0.006146071428571439,
-            "range": 0.01429999999999998,
-            "atr_mult": 2.326689522924044,
+            "level_entry": 1.284075,
+            "atr_val": 0.00630535714285715,
+            "range": 0.008249999999999869,
+            "atr_mult": 1.3084112149532487,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 1.290155,
-            "exit_warned": true
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
         }
     },
     "AUDUSD": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.65038,
-            "atr_val": 0.004970357142857151,
-            "range": 0.00990000000000002,
-            "atr_mult": 1.9918085794352236,
+            "level_entry": 0.64498,
+            "atr_val": 0.004777857142857151,
+            "range": 0.008220000000000005,
+            "atr_mult": 1.7204365375990411,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.649175,
-            "exit_warned": true
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
         }
     },
     "USDCAD": {},
@@ -96,15 +102,13 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.53528,
-            "atr_val": 0.0037785714285714406,
-            "range": 0.008500000000000063,
-            "atr_mult": 2.249527410207949,
+            "level_entry": 0.53449,
+            "atr_val": 0.0037992857142857273,
+            "range": 0.004489999999999994,
+            "atr_mult": 1.1818010904305265,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.53456,
-            "exit_warned": true
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPJPY": {
@@ -156,15 +160,13 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 3695.532,
-            "atr_val": 102.03314285714282,
-            "range": 136.27599999999984,
-            "atr_mult": 1.3356052375138598,
+            "level_entry": 3654.447,
+            "atr_val": 94.16600000000001,
+            "range": 93.29099999999971,
+            "atr_mult": 0.9907078988169796,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 3664.251,
-            "exit_warned": true
+            "setup_time": "2026-12-14 00:00:00",
+            "status": "WAITING"
         }
     },
     "BTCUSD": {}
