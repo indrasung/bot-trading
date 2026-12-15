@@ -39,7 +39,7 @@
             "atr_mult": 1.6630814550935045,
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     },
     "EURCAD": {
@@ -94,7 +94,7 @@
             "atr_mult": 1.7204365375990411,
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     },
     "USDCAD": {},
@@ -108,7 +108,7 @@
             "atr_mult": 1.1818010904305265,
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     },
     "GBPJPY": {
