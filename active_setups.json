@@ -69,7 +69,8 @@
             "atr_mult": 0.9455876783234719,
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 1.073705
         }
     },
     "GBPUSD": {
