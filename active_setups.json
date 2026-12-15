@@ -14,7 +14,19 @@
             "exit_warned": true
         }
     },
-    "EURCHF": {},
+    "EURCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.934705,
+            "atr_val": 0.004136428571428573,
+            "range": 0.0044399999999999995,
+            "atr_mult": 1.0733897427041956,
+            "tf": "1d",
+            "setup_time": "2026-12-15 00:00:00",
+            "status": "WAITING"
+        }
+    },
     "GBPCHF": {
         "8020": {
             "type": "80-20 SELL",
@@ -162,22 +174,10 @@
             "tf": "1d",
             "setup_time": "2026-12-10 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.3915,
+            "sl_aktif": 86.393,
             "exit_warned": true
         }
     },
-    "XAUUSD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 3654.447,
-            "atr_val": 94.16600000000001,
-            "range": 93.29099999999971,
-            "atr_mult": 0.9907078988169796,
-            "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "WAITING"
-        }
-    },
+    "XAUUSD": {},
     "BTCUSD": {}
 }
