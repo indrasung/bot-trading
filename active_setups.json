@@ -40,7 +40,8 @@
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.93052
+            "sl_aktif": 0.93052,
+            "exit_warned": true
         }
     },
     "EURCAD": {
@@ -70,7 +71,8 @@
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.073705
+            "sl_aktif": 1.073705,
+            "exit_warned": true
         }
     },
     "GBPUSD": {
@@ -84,7 +86,8 @@
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.284075
+            "sl_aktif": 1.284075,
+            "exit_warned": true
         }
     },
     "AUDUSD": {
@@ -98,7 +101,8 @@
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.64498
+            "sl_aktif": 0.64498,
+            "exit_warned": true
         }
     },
     "USDCAD": {},
@@ -113,7 +117,8 @@
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.534485
+            "sl_aktif": 0.534485,
+            "exit_warned": true
         }
     },
     "GBPJPY": {
