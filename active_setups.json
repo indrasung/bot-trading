@@ -39,7 +39,7 @@
             "atr_mult": 1.6630814550935045,
             "tf": "1d",
             "setup_time": "2026-12-14 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "EURCAD": {
