@@ -1,5 +1,17 @@
 {
-    "USDCHF": {},
+    "USDCHF": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.874215,
+            "atr_val": 0.006291428571428559,
+            "range": 0.007120000000000015,
+            "atr_mult": 1.1316984559491419,
+            "tf": "1d",
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
+        }
+    },
     "NZDCHF": {
         "8020": {
             "type": "80-20 SELL",
@@ -61,15 +73,13 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 1.5502,
-            "atr_val": 0.006888571428571418,
-            "range": 0.006450000000000067,
-            "atr_mult": 0.9363334715885635,
+            "level_entry": 1.54346,
+            "atr_val": 0.0069082142857142936,
+            "range": 0.00878000000000001,
+            "atr_mult": 1.2709507315307864,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 1.54805,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPCAD": {},
@@ -77,61 +87,65 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 1.073705,
-            "atr_val": 0.0056578571428571745,
-            "range": 0.005350000000000188,
-            "atr_mult": 0.9455876783234719,
+            "level_entry": 1.066275,
+            "atr_val": 0.0062139285714285985,
+            "range": 0.010059999999999958,
+            "atr_mult": 1.6189436174492648,
             "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 1.073705,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPUSD": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 1.284075,
-            "atr_val": 0.00630535714285715,
-            "range": 0.008249999999999869,
-            "atr_mult": 1.3084112149532487,
+            "level_entry": 1.272805,
+            "atr_val": 0.006792142857142881,
+            "range": 0.011460000000000026,
+            "atr_mult": 1.6872436638973582,
             "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 1.284075,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
     "AUDUSD": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.64498,
-            "atr_val": 0.004777857142857151,
-            "range": 0.008220000000000005,
-            "atr_mult": 1.7204365375990411,
+            "level_entry": 0.63752,
+            "atr_val": 0.00497392857142858,
+            "range": 0.005929999999999991,
+            "atr_mult": 1.1922165577654877,
             "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.64498,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
-    "USDCAD": {},
+    "USDCAD": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.449235,
+            "atr_val": 0.006875357142857109,
+            "range": 0.007540000000000102,
+            "atr_mult": 1.096670302841431,
+            "tf": "1d",
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
+        }
+    },
     "NZDUSD": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.53449,
-            "atr_val": 0.0037992857142857273,
-            "range": 0.004489999999999994,
-            "atr_mult": 1.1818010904305265,
+            "level_entry": 0.53145,
+            "atr_val": 0.003916071428571445,
+            "range": 0.004630000000000023,
+            "atr_mult": 1.1823073415412686,
             "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.534485,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPJPY": {
@@ -153,30 +167,26 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 173.9495,
-            "atr_val": 0.780142857142861,
-            "range": 1.4850000000000136,
-            "atr_mult": 1.9034975279252964,
+            "level_entry": 173.0015,
+            "atr_val": 0.8393928571428627,
+            "range": 1.1750000000000114,
+            "atr_mult": 1.3998212994085903,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 173.9495,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WARNING"
         }
     },
     "NZDJPY": {
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 86.536,
-            "atr_val": 0.6035357142857133,
-            "range": 1.0529999999999973,
-            "atr_mult": 1.7447186224036908,
+            "level_entry": 86.182,
+            "atr_val": 0.6086428571428552,
+            "range": 0.5559999999999974,
+            "atr_mult": 0.9135078042483263,
             "tf": "1d",
-            "setup_time": "2026-12-10 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 86.393,
-            "exit_warned": true
+            "setup_time": "2026-12-16 00:00:00",
+            "status": "WAITING"
         }
     },
     "XAUUSD": {},
