@@ -24,7 +24,8 @@
             "atr_mult": 1.0733897427041956,
             "tf": "1d",
             "setup_time": "2026-12-15 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "exit_warned": true
         }
     },
     "GBPCHF": {
