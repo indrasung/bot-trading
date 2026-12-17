@@ -146,7 +146,8 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.53121
+            "sl_aktif": 0.53121,
+            "exit_warned": true
         }
     },
     "GBPJPY": {
@@ -175,7 +176,8 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 172.969
+            "sl_aktif": 172.969,
+            "exit_warned": true
         }
     },
     "NZDJPY": {
@@ -189,7 +191,8 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.1385
+            "sl_aktif": 86.1385,
+            "exit_warned": true
         }
     },
     "XAUUSD": {},
