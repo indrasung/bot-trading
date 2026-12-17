@@ -1,14 +1,14 @@
 {
     "USDCHF": {
         "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 0.874215,
-            "atr_val": 0.006291428571428559,
-            "range": 0.007120000000000015,
-            "atr_mult": 1.1316984559491419,
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 0.866965,
+            "atr_val": 0.006077142857142852,
+            "range": 0.006870000000000043,
+            "atr_mult": 1.130465444287737,
             "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
+            "setup_time": "2026-12-17 00:00:00",
             "status": "WAITING"
         }
     },
@@ -56,85 +56,47 @@
     },
     "AUDCAD": {
         "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 0.93052,
-            "atr_val": 0.005213214285714284,
-            "range": 0.008669999999999956,
-            "atr_mult": 1.6630814550935045,
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.93148,
+            "atr_val": 0.005386071428571416,
+            "range": 0.006399999999999961,
+            "atr_mult": 1.1882501160400458,
             "tf": "1d",
-            "setup_time": "2026-12-14 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.93052,
-            "exit_warned": true
-        }
-    },
-    "EURCAD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 1.54346,
-            "atr_val": 0.0069082142857142936,
-            "range": 0.00878000000000001,
-            "atr_mult": 1.2709507315307864,
-            "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
+            "setup_time": "2026-12-17 00:00:00",
             "status": "WAITING"
         }
     },
+    "EURCAD": {},
     "GBPCAD": {},
     "EURUSD": {
         "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 1.066275,
-            "atr_val": 0.0062139285714285985,
-            "range": 0.010059999999999958,
-            "atr_mult": 1.6189436174492648,
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.072745,
+            "atr_val": 0.006119642857142885,
+            "range": 0.006010000000000071,
+            "atr_mult": 0.982083454916844,
             "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
+            "setup_time": "2026-12-17 00:00:00",
             "status": "WAITING"
         }
     },
-    "GBPUSD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 1.272805,
-            "atr_val": 0.006792142857142881,
-            "range": 0.011460000000000026,
-            "atr_mult": 1.6872436638973582,
-            "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
-            "status": "WARNING"
-        }
-    },
+    "GBPUSD": {},
     "AUDUSD": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 0.63752,
-            "atr_val": 0.00497392857142858,
-            "range": 0.005929999999999991,
-            "atr_mult": 1.1922165577654877,
-            "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
-            "status": "WAITING"
-        }
-    },
-    "USDCAD": {
         "8020": {
             "type": "80-20 SELL",
             "dir": "SELL",
-            "level_entry": 1.449235,
-            "atr_val": 0.006875357142857109,
-            "range": 0.007540000000000102,
-            "atr_mult": 1.096670302841431,
+            "level_entry": 0.64506,
+            "atr_val": 0.005018214285714291,
+            "range": 0.00600999999999996,
+            "atr_mult": 1.1976371788484714,
             "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
+            "setup_time": "2026-12-17 00:00:00",
             "status": "WAITING"
         }
     },
+    "USDCAD": {},
     "NZDUSD": {
         "8020": {
             "type": "80-20 BUY",
