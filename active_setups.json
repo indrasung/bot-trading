@@ -77,7 +77,7 @@
             "atr_mult": 1.525970912577903,
             "tf": "1d",
             "setup_time": "2026-12-18 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "GBPCAD": {},
