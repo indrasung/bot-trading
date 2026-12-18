@@ -10,7 +10,8 @@
             "tf": "1d",
             "setup_time": "2026-12-17 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.866065
+            "sl_aktif": 0.866065,
+            "exit_warned": true
         }
     },
     "NZDCHF": {
@@ -80,7 +81,8 @@
             "atr_mult": 0.982083454916844,
             "tf": "1d",
             "setup_time": "2026-12-17 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "exit_warned": true
         }
     },
     "GBPUSD": {},
