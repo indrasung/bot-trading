@@ -37,7 +37,7 @@
             "atr_mult": 0.8395292359424731,
             "tf": "1d",
             "setup_time": "2026-12-18 00:00:00",
-            "status": "WAITING"
+            "status": "WARNING"
         }
     },
     "GBPCHF": {
