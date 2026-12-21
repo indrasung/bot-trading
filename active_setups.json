@@ -14,19 +14,7 @@
             "exit_warned": true
         }
     },
-    "NZDCHF": {
-        "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 0.46587,
-            "atr_val": 0.002851428571428568,
-            "range": 0.0027699999999999947,
-            "atr_mult": 0.9714428857715424,
-            "tf": "1d",
-            "setup_time": "2026-12-18 00:00:00",
-            "status": "WAITING"
-        }
-    },
+    "NZDCHF": {},
     "EURCHF": {
         "8020": {
             "type": "80-20 BUY",
@@ -163,17 +151,5 @@
     },
     "XAUUSD": {},
     "BTCUSD": {},
-    "EURGBP": {
-        "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 0.835015,
-            "atr_val": 0.002785357142857135,
-            "range": 0.004049999999999998,
-            "atr_mult": 1.4540325682779878,
-            "tf": "1d",
-            "setup_time": "2026-12-18 00:00:00",
-            "status": "WAITING"
-        }
-    }
+    "EURGBP": {}
 }
