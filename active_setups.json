@@ -26,7 +26,8 @@
             "tf": "1d",
             "setup_time": "2026-12-18 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.927165
+            "sl_aktif": 0.927165,
+            "exit_warned": true
         }
     },
     "GBPCHF": {
@@ -68,7 +69,8 @@
             "tf": "1d",
             "setup_time": "2026-12-18 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.537515
+            "sl_aktif": 1.537515,
+            "exit_warned": true
         }
     },
     "GBPCAD": {},
