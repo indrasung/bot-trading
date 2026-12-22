@@ -112,7 +112,7 @@
             "atr_mult": 0.8749480187726233,
             "tf": "1d",
             "setup_time": "2026-12-21 00:00:00",
-            "status": "EXECUTION"
+            "status": "TRIGGERED"
         }
     },
     "NZDUSD": {
