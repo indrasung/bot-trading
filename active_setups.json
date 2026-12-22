@@ -83,7 +83,8 @@
             "atr_mult": 1.1621904429717467,
             "tf": "1d",
             "setup_time": "2026-12-21 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 1.835165
         }
     },
     "EURUSD": {
