@@ -112,7 +112,8 @@
             "atr_mult": 0.8749480187726233,
             "tf": "1d",
             "setup_time": "2026-12-21 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 1.436435
         }
     },
     "NZDUSD": {
