@@ -130,7 +130,7 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.53395,
+            "sl_aktif": 0.53495,
             "exit_warned": true
         }
     },
@@ -175,7 +175,7 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.173,
+            "sl_aktif": 86.4195,
             "exit_warned": true
         }
     },
