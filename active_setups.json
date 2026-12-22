@@ -84,7 +84,8 @@
             "tf": "1d",
             "setup_time": "2026-12-21 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.835165
+            "sl_aktif": 1.835165,
+            "exit_warned": true
         }
     },
     "EURUSD": {
@@ -114,7 +115,8 @@
             "tf": "1d",
             "setup_time": "2026-12-21 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 1.436435
+            "sl_aktif": 1.436435,
+            "exit_warned": true
         }
     },
     "NZDUSD": {
