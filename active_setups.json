@@ -130,7 +130,7 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 0.53506,
+            "sl_aktif": 0.53538,
             "exit_warned": true
         }
     },
@@ -151,17 +151,15 @@
     },
     "EURJPY": {
         "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 173.0015,
-            "atr_val": 0.8393928571428627,
-            "range": 1.1750000000000114,
-            "atr_mult": 1.3998212994085903,
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 173.5055,
+            "atr_val": 0.8232142857142902,
+            "range": 0.8870000000000005,
+            "atr_mult": 1.0774837310195173,
             "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 172.969,
-            "exit_warned": true
+            "setup_time": "2026-12-24 00:00:00",
+            "status": "WAITING"
         }
     },
     "NZDJPY": {
@@ -175,7 +173,7 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.442,
+            "sl_aktif": 86.57,
             "exit_warned": true
         }
     },
