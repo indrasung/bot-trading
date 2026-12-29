@@ -106,17 +106,15 @@
     "AUDUSD": {},
     "USDCAD": {
         "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 1.437445,
-            "atr_val": 0.006011785714285686,
-            "range": 0.00525999999999982,
-            "atr_mult": 0.8749480187726233,
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 1.441215,
+            "atr_val": 0.004786071428571411,
+            "range": 0.007089999999999819,
+            "atr_mult": 1.4813819864188915,
             "tf": "1d",
-            "setup_time": "2026-12-21 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 1.436435,
-            "exit_warned": true
+            "setup_time": "2026-12-29 00:00:00",
+            "status": "WAITING"
         }
     },
     "NZDUSD": {
@@ -161,7 +159,7 @@
             "tf": "1d",
             "setup_time": "2026-12-16 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 86.933,
+            "sl_aktif": 87.012,
             "exit_warned": true
         }
     },
