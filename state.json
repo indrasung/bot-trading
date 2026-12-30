@@ -1,14 +1,6 @@
 {
-    "pinball_entry_date": "2026-12-30",
-    "pinball_watch_pairs": [
-        "USDJPY",
-        "AUDUSD",
-        "GBPJPY",
-        "EURJPY",
-        "NZDJPY",
-        "EURCHF",
-        "AUDCAD"
-    ],
+    "pinball_entry_date": "2026-12-31",
+    "pinball_watch_pairs": [],
     "USDJPY_8020": "2026-12-30 00:00:00",
     "USDCHF_8020": "2026-12-29 00:00:00",
     "EURGBP_8020": "2026-12-30 00:00:00",
