@@ -175,6 +175,18 @@
         }
     },
     "XAUUSD": {},
-    "BTCUSD": {},
+    "BTCUSD": {
+        "8020": {
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 50137.52,
+            "atr_val": 2219.6150000000007,
+            "range": 2490.3899999999994,
+            "atr_mult": 1.121991876969654,
+            "tf": "1d",
+            "setup_time": "2026-12-30 00:00:00",
+            "status": "WAITING"
+        }
+    },
     "EURGBP": {}
 }
