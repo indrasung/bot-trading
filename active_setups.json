@@ -1,17 +1,15 @@
 {
     "USDCHF": {
         "8020": {
-            "type": "80-20 BUY",
-            "dir": "BUY",
-            "level_entry": 0.866965,
-            "atr_val": 0.006077142857142852,
-            "range": 0.006870000000000043,
-            "atr_mult": 1.130465444287737,
+            "type": "80-20 SELL",
+            "dir": "SELL",
+            "level_entry": 0.874585,
+            "atr_val": 0.004406785714285718,
+            "range": 0.006079999999999974,
+            "atr_mult": 1.3796904125131626,
             "tf": "1d",
-            "setup_time": "2026-12-17 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.866065,
-            "exit_warned": true
+            "setup_time": "2026-12-31 00:00:00",
+            "status": "WAITING"
         }
     },
     "NZDCHF": {},
@@ -34,14 +32,13 @@
         "8020": {
             "type": "80-20 SELL",
             "dir": "SELL",
-            "level_entry": 1.11374,
-            "atr_val": 0.00577785714285712,
-            "range": 0.006909999999999972,
-            "atr_mult": 1.1959451106440844,
+            "level_entry": 1.10933,
+            "atr_val": 0.004695000000000052,
+            "range": 0.006269999999999998,
+            "atr_mult": 1.3354632587859272,
             "tf": "1d",
-            "setup_time": "2026-12-08 00:00:00",
-            "status": "TRIGGERED",
-            "exit_warned": true
+            "setup_time": "2026-12-31 00:00:00",
+            "status": "WAITING"
         }
     },
     "AUDCAD": {
@@ -90,16 +87,15 @@
     },
     "EURUSD": {
         "8020": {
-            "type": "80-20 SELL",
-            "dir": "SELL",
-            "level_entry": 1.072745,
-            "atr_val": 0.006119642857142885,
-            "range": 0.006010000000000071,
-            "atr_mult": 0.982083454916844,
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 1.054065,
+            "atr_val": 0.005203928571428611,
+            "range": 0.007039999999999935,
+            "atr_mult": 1.3528241026696637,
             "tf": "1d",
-            "setup_time": "2026-12-17 00:00:00",
-            "status": "TRIGGERED",
-            "exit_warned": true
+            "setup_time": "2026-12-31 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPUSD": {},
@@ -122,15 +118,13 @@
         "8020": {
             "type": "80-20 BUY",
             "dir": "BUY",
-            "level_entry": 0.53145,
-            "atr_val": 0.003916071428571445,
-            "range": 0.004630000000000023,
-            "atr_mult": 1.1823073415412686,
+            "level_entry": 0.53193,
+            "atr_val": 0.0029735714285714404,
+            "range": 0.003390000000000004,
+            "atr_mult": 1.1400432380494805,
             "tf": "1d",
-            "setup_time": "2026-12-16 00:00:00",
-            "status": "TRIGGERED",
-            "sl_aktif": 0.53622,
-            "exit_warned": true
+            "setup_time": "2026-12-31 00:00:00",
+            "status": "WAITING"
         }
     },
     "GBPJPY": {
@@ -193,5 +187,17 @@
             "exit_warned": true
         }
     },
-    "EURGBP": {}
+    "EURGBP": {
+        "8020": {
+            "type": "80-20 BUY",
+            "dir": "BUY",
+            "level_entry": 0.831655,
+            "atr_val": 0.002757142857142863,
+            "range": 0.0031399999999999206,
+            "atr_mult": 1.138860103626912,
+            "tf": "1d",
+            "setup_time": "2026-12-31 00:00:00",
+            "status": "WAITING"
+        }
+    }
 }
