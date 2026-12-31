@@ -143,7 +143,8 @@
             "atr_mult": 1.0745457632874853,
             "tf": "1d",
             "setup_time": "2026-12-30 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 206.125
         }
     },
     "EURJPY": {
@@ -156,7 +157,8 @@
             "atr_mult": 1.2500345542501627,
             "tf": "1d",
             "setup_time": "2026-12-30 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "sl_aktif": 172.0475
         }
     },
     "NZDJPY": {
