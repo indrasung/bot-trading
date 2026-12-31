@@ -144,7 +144,8 @@
             "tf": "1d",
             "setup_time": "2026-12-30 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 206.125
+            "sl_aktif": 206.125,
+            "exit_warned": true
         }
     },
     "EURJPY": {
@@ -158,7 +159,8 @@
             "tf": "1d",
             "setup_time": "2026-12-30 00:00:00",
             "status": "TRIGGERED",
-            "sl_aktif": 172.0475
+            "sl_aktif": 172.0475,
+            "exit_warned": true
         }
     },
     "NZDJPY": {
@@ -187,7 +189,8 @@
             "atr_mult": 1.121991876969654,
             "tf": "1d",
             "setup_time": "2026-12-30 00:00:00",
-            "status": "TRIGGERED"
+            "status": "TRIGGERED",
+            "exit_warned": true
         }
     },
     "EURGBP": {}
