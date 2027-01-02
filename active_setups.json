@@ -183,7 +183,7 @@
             "atr_mult": 1.1698169131964562,
             "tf": "1d",
             "setup_time": "2027-01-01 00:00:00",
-            "status": "WARNING"
+            "status": "EXECUTION"
         }
     },
     "EURGBP": {
